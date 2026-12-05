@@ -7,9 +7,9 @@
 		"ios": "2.2091"
 	},
 	"id": "$MOD_ID",
-	"name": "$MOD_NAME",
-	"version": "$MOD_VERSION",
-	"developer": "$MOD_DEVELOPER",
+	"name": "dash geometry",
+	"version": "1.0.0",
+	"developer": "miranstavr1",
 	"description": "$MOD_DESCRIPTION",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
